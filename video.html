@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <script src="js/main.js" defer></script>
+    <script src="https://kit.fontawesome.com/526849ee76.js" crossorigin="anonymous" defer></script>
+    <title>Laboration 3.1</title>
+</head>
+
+<body>
+    <header>
+        <div id="header-section">
+            <h1>Filma och redigera</h1>
+            <button id="hamburger-menu" aria-label="Öppna menyn">
+                <i class="fa-solid fa-bars fa-xl" id="burger"></i>Meny
+            </button>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li class="nav-li"><a href="index.html">Laboration 3.1</a></li>
+                <li class="nav-li"><a href="video.html">Laboration 3.2</a></li>
+            </ul>
+            <button id="close-menu" aria-label="Stäng menyn">Stäng menyn
+                <i class="fa-solid fa-circle-xmark fa-2xl"></i>
+            </button>
+        </nav>
+    </header>
+    <main>
+       <video autoplay muted loop id="misoVideo">
+        <source src="Kottmiso.mp4" type="video/mp4">
+       </video>
+
+       <div class="info">
+        <h1>Videobakgrund</h1>
+        <p>En video på Miso som äter kottar</p>
+
+        <button id="pauseButton">Pausa</button>
+       </div>
+    </main>
+    <footer>
+<i id="copyright" class="fa-regular fa-copyright fa-xl" style="color: #96E6B3;"></i><p>2026, Frida Ternström</p>
+    </footer>
+</body>
+
+</html>

@@ -15,6 +15,7 @@ body {
 
 header h1 {
     color: white;
+    font-size: 1.6rem;
 }
 
 .menu {
@@ -29,6 +30,8 @@ header h1 {
 }
 
 #hamburger-menu {
+    display: flex;
+    align-items: center;
     background-color: #568259;
     padding: 10px 20px 10px 5px;
     font-size: 1.2rem;
@@ -71,6 +74,8 @@ nav a {
 }
 
 #close-menu {
+    display: flex;
+    align-items: center;
     background-color: #568259;
     border: none;
     cursor: pointer;
@@ -161,6 +166,10 @@ footer p {
 }
 
 @media (min-width: 600px) {
+
+header h1 {
+    font-size: 2rem;
+}
 
 #video-container {
     padding-bottom: 50%;
@@ -258,4 +267,26 @@ nav li {
     margin-left: 10%;
 }
 
+}
+
+/* Här börjar css för video-sidan */
+
+#misoVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    top: 105px;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.info {
+    position: fixed;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: #f1f1f1;
+    width: 100%;
+    padding: 20px;
 }
