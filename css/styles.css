@@ -58,7 +58,7 @@ nav ul {
 
 nav li {
     list-style: none;
-    padding: 30px;
+    padding: 30px 0px 30px 0px;
 }
 
 nav a:hover {
@@ -89,9 +89,9 @@ nav a {
     border-radius: 10px;
 }
 
-main {
+#background-main {
     background-color: #568259;
-    padding-top: 60px;
+padding-top: 60px;
     padding-bottom: 80px;
 }
 
@@ -271,17 +271,18 @@ nav li {
 
 /* Här börjar css för video-sidan */
 
-#misoVideo {
-    position: fixed;
-    right: 0;
-    bottom: 0;
-    top: 105px;
-    min-width: 100%;
-    min-height: 100%;
+
+#videoContainer {
+    position: relative;
+    background-color: yellow;
 }
 
+#videoContainer video {
+    display: block;
+    width: 100%;
+}
 .info {
-    position: fixed;
+    position: absolute;
     bottom: 0;
     background: rgba(0, 0, 0, 0.5);
     color: #f1f1f1;
