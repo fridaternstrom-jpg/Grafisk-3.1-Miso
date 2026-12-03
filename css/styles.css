@@ -351,6 +351,11 @@ footer p {
     margin: 0;
 }
 
+.video-info a {
+    color: black;
+    font-weight: 700;
+}
+
 @media (min-width: 450px) {
 
     .info h2 {
