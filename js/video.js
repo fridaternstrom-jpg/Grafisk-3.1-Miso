@@ -11,3 +11,16 @@ hamburgerMenu.addEventListener("click", function () {
 closeMenu.addEventListener("click", function () {
     menuEl.classList.remove("open");
 })
+
+const pauseButton = document.querySelector("#pauseButton");
+const backgroundVideo = document.querySelector("#backgroundVideo");
+
+pauseButton.addEventListener("click", function () {
+    if (backgroundVideo.paused) {
+        backgroundVideo.play();
+        pauseButton.innerHTML = "Pausa";
+    } else {
+        backgroundVideo.pause();
+        pauseButton.innerHTML = "Spela";
+    }
+});
