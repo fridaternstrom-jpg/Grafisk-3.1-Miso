@@ -280,7 +280,7 @@ footer p {
 #videoContainer {
     position: relative;
     margin: 0;
-    background-color: yellow;
+    background-color: #464E47;
     display: flex;
     justify-content: center;
 }
